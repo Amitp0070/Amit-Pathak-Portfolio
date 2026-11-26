@@ -244,7 +244,8 @@ const Hero = () => {
                 onClick={() => {
                   const el = document.getElementById("projects");
                   if (!el) return;
-                  if (window.__lenis) window.__lenis.scrollTo(el, { offset: -70 });
+                  if (window.__lenis)
+                    window.__lenis.scrollTo(el, { offset: -70 });
                   else el.scrollIntoView({ behavior: "smooth" });
                 }}
                 className="btn-primary magnetic px-8 py-4 text-base"
@@ -269,14 +270,14 @@ const Hero = () => {
 
               {/* Resume download — drop your file at public/resume.pdf and this works. */}
               <a
-                href="/resume.pdf"
+                href="https://drive.google.com/file/d/13hnBG8oahZB6I7yY8yS1Gz2fdvTYgPOs/view?usp=drive_link"
                 download="Amit-Pathak-Resume.pdf"
                 className="btn-outline px-8 py-4 text-base flex items-center justify-center"
                 style={{
                   borderRadius: "4px",
                 }}
               >
-                <SwapText>Get Resume ↓</SwapText>
+                <SwapText>Download Resume ↓</SwapText>
               </a>
             </div>
 
@@ -284,7 +285,7 @@ const Hero = () => {
             <div className="reveal-fade delay-700 flex items-center gap-6 mt-10 justify-center lg:justify-start flex-wrap">
               {[
                 { num: 2, suffix: "+", label: "Years Experience" },
-                { num: 10, suffix: "+", label: "Production Projects" },
+                { num: 5, suffix: "+", label: "Production Projects" },
                 { num: 3, suffix: "", label: "Enterprise Products" },
               ].map((s, i) => (
                 <div

@@ -143,11 +143,7 @@ const Experience = () => {
   useScrollReveal();
 
   return (
-    <section
-      id="experience"
-      className="py-10"
-      style={{ background: "var(--bg)" }}
-    >
+    <section id="experience" className="py-10" style={{ background: "var(--bg)" }}>
       <div className="max-w-6xl mx-auto px-6">
         <div className="sr-hidden sr-d1 mb-2">
           <span className="section-label" style={{ borderRadius: "4px" }}>

@@ -62,11 +62,7 @@ const About = () => {
               letterSpacing: "-0.02em",
             }}
           >
-            <RevealText
-              as="span"
-              className="block"
-              text="The developer behind"
-            />
+            <RevealText as="span" className="block" text="The developer behind" />
             <span className="grad-text font-display italic">
               backend and AI systems
             </span>
@@ -124,7 +120,9 @@ const About = () => {
               Backend Developer with 2+ years of experience building enterprise
               ERP systems, scalable backend APIs, and AI-powered products.
               Currently working at{" "}
-              <strong style={{ color: "var(--text-primary)" }}>Sevitsil</strong>
+              <strong style={{ color: "var(--text-primary)" }}>
+                Sevitsil
+              </strong>
               , after previously working at{" "}
               <strong style={{ color: "var(--text-primary)" }}>
                 TechnoBren Infotech Pvt. Ltd.

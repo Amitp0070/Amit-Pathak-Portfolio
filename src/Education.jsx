@@ -67,7 +67,7 @@ const EDUCATION = [
 
 const PRODUCED = [
   "2+ years across three roles — a full-stack internship, enterprise ERP engineering, and AI product development.",
-  "Sevitsil Solutions — built an AI Digital Twin and social-automation platform end to end: RAG agents, vector search, embeddings and multi-provider LLMs on FastAPI + PostgreSQL with real-time WebSockets.",
+  "Sevitsil — built an AI Digital Twin and social-automation platform end to end: RAG agents, vector search, embeddings and multi-provider LLMs on FastAPI + PostgreSQL with real-time WebSockets.",
   "TechnoBren Infotech — shipped enterprise ERP modules in Laravel: secure REST APIs, role-based access (Passport, Sanctum, Spatie) and SAP/EFRIS integrations for inventory, invoicing and taxation.",
   "Digipodium (internship) — delivered a full-stack Django platform end to end, my first hands-on production workflow.",
 ];
