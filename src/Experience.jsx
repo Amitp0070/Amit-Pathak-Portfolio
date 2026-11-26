@@ -12,10 +12,10 @@ import {
 const EXPERIENCES = [
   {
     no: "01",
-    company: "Sevitsil Solutions",
+    company: "Sevitsil",
     role: "Backend Developer",
     period: "Jun 2026 — Present",
-    location: "India",
+    location: "Mehsana, Gujrat, India",
     type: "Full-time",
     focus: "AI Products & Backend Engineering",
     icon: <Bot size={20} />,

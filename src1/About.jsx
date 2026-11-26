@@ -113,7 +113,7 @@ const About = () => {
                   className="font-mono-custom text-xs mt-0.5"
                   style={{ color: "var(--text-muted)" }}
                 >
-                  Jaunpur, Uttar Pradesh, India
+                  Azamgarh, Uttar Pradesh, India
                 </p>
               </div>
             </div>
