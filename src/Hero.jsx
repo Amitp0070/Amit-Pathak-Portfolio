@@ -270,7 +270,7 @@ const Hero = () => {
 
               {/* Resume download — drop your file at public/resume.pdf and this works. */}
               <a
-                href="https://drive.google.com/file/d/1TjSEvcffOMciTg5F5sIvDem18EFizozE/view?usp=drive_link"
+                href="https://drive.google.com/file/d/1lKuRRw4NFoZkuMrDGHkGQeP5etRFu2K3/view?usp=drive_link"
                 download="Amit-Pathak-Resume.pdf"
                 className="btn-outline px-8 py-4 text-base flex items-center justify-center"
                 style={{
